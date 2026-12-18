@@ -183,6 +183,15 @@ These entries are intended to be playable games or game projects whose source co
 - **[Pikifen](https://github.com/Espyo/Pikifen)** — Open-source Pikmin-inspired engine/game project.
 - **[Pooltool](https://github.com/ekiefl/pooltool)** — Billiards simulation and physics project.
 - **[YSFlight Community Edition](https://forum.ysfhq.com/viewtopic.php?t=11132)** — Community-developed flight simulator branch.
+- **[R: Racing Evolution Recomp](https://github.com/PipeKnight/r-racing-evolution)** — Circuit racing with a wider camera. Requires your own PS2 disc image.
+- **[Sega Rally 2006 Recomp](https://github.com/PipeKnight/sega-rally-2006)** — Arcade rally racing with controller remapping. Requires your own PS2 disc image.
+- **[TOCA Race Driver 2 Recomp](https://github.com/PipeKnight/toca-race-driver-2)** — Touring car racing with analog trigger controls. Requires your own PS2 disc image.
+- **[TOCA Race Driver 3 Recomp](https://github.com/PipeKnight/toca-race-driver-3)** — Multi-discipline racing with wheel and pedal support. Requires your own PS2 disc image.
+- **[Tokyo Xtreme Racer 3 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-3)** — Highway racing with scripted battle and save tests. Requires your own PS2 disc image.
+- **[Tokyo Xtreme Racer Drift Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift)** — Mountain drift racing with analog trigger controls. Requires your own PS2 disc image.
+- **[Tokyo Xtreme Racer Drift 2 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2)** — Mountain racing with adjustable rendering resolution. Requires your own PS2 disc image.
+- **[Tokyo Xtreme Racer Zero Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-zero)** — Night highway racing with a low-spec display preset. Requires your own PS2 disc image.
+- **[WRC: Rally Evolved Recomp](https://github.com/PipeKnight/wrc-rally-evolved)** — Stage rally driving with wheel and pedal calibration. Requires your own PS2 disc image.
 
 ## Sandbox & survival
 
