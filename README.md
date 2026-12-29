@@ -35,7 +35,7 @@ This repository is an **index, not a mirror**. The projects listed here remain t
 | Area | Approx. entries |
 | --- | ---: |
 | 🎮 Open-source games | 275 unique |
-| 🕹️ Classic reimplementations / source ports | 49 unique |
+| 🕹️ Classic reimplementations / source ports | 60 unique |
 | 🧩 Engines & frameworks | 22 unique |
 | 🛠️ Tools & libraries | 15 unique |
 | 📚 Learning resources | 10+ |
@@ -183,15 +183,6 @@ These entries are intended to be playable games or game projects whose source co
 - **[Pikifen](https://github.com/Espyo/Pikifen)** — Open-source Pikmin-inspired engine/game project.
 - **[Pooltool](https://github.com/ekiefl/pooltool)** — Billiards simulation and physics project.
 - **[YSFlight Community Edition](https://forum.ysfhq.com/viewtopic.php?t=11132)** — Community-developed flight simulator branch.
-- **[R: Racing Evolution Recomp](https://github.com/PipeKnight/r-racing-evolution)** — Circuit racing with a wider camera. Requires your own PS2 disc image.
-- **[Sega Rally 2006 Recomp](https://github.com/PipeKnight/sega-rally-2006)** — Arcade rally racing with controller remapping. Requires your own PS2 disc image.
-- **[TOCA Race Driver 2 Recomp](https://github.com/PipeKnight/toca-race-driver-2)** — Touring car racing with analog trigger controls. Requires your own PS2 disc image.
-- **[TOCA Race Driver 3 Recomp](https://github.com/PipeKnight/toca-race-driver-3)** — Multi-discipline racing with wheel and pedal support. Requires your own PS2 disc image.
-- **[Tokyo Xtreme Racer 3 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-3)** — Highway racing with scripted battle and save tests. Requires your own PS2 disc image.
-- **[Tokyo Xtreme Racer Drift Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift)** — Mountain drift racing with analog trigger controls. Requires your own PS2 disc image.
-- **[Tokyo Xtreme Racer Drift 2 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2)** — Mountain racing with adjustable rendering resolution. Requires your own PS2 disc image.
-- **[Tokyo Xtreme Racer Zero Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-zero)** — Night highway racing with a low-spec display preset. Requires your own PS2 disc image.
-- **[WRC: Rally Evolved Recomp](https://github.com/PipeKnight/wrc-rally-evolved)** — Stage rally driving with wheel and pedal calibration. Requires your own PS2 disc image.
 
 ## Sandbox & survival
 
@@ -462,6 +453,7 @@ These projects are especially useful for studying reverse engineering, compatibi
 - **[OpenLara](https://github.com/XProger/OpenLara)** — Tomb Raider engine recreation.
 - **[OpenRW](https://github.com/rwengine/openrw)** — Grand Theft Auto III engine reimplementation.
 - **[Julius](https://github.com/bvschaik/julius)** — Caesar III reimplementation.
+- **[Looking Glass](https://github.com/looking-glass-project/LookingGlass)** — Experimental Rust recreation of American McGee's Alice for Windows; requires compatible English 2011 game data.
 - **[Akhenaten](https://github.com/dalerank/Akhenaten)** — Pharaoh/Cleopatra-inspired open engine/game project.
 - **[Zelda3](https://github.com/snesrev/zelda3)** — Reverse-engineered Zelda: A Link to the Past codebase.
 - **[Zelda: Twilight Princess decompilation](https://github.com/zeldaret/tp)** — Human-readable decompilation project.
@@ -489,6 +481,7 @@ These projects are especially useful for studying reverse engineering, compatibi
 - **[Wargus](https://github.com/Wargus/wargus)** — Warcraft II mod built on Stratagus.
 - **[OpenFodder](https://github.com/OpenFodder/openfodder)** — Open-source port of Cannon Fodder; original game data remains separately licensed.
 - **[CorsixTH](https://github.com/CorsixTH/CorsixTH)** — Theme Hospital reimplementation.
+- **[DRIG](https://github.com/PipeKnight/drig-race-driver)** — Rust/Bevy engine reimplementation of Race Driver: GRID (2008) with playable races; requires the original PC game files.
 - **[OpenRCT2](https://github.com/OpenRCT2/OpenRCT2)** — RollerCoaster Tycoon 2 reimplementation.
 - **[OpenTTD](https://github.com/OpenTTD/OpenTTD)** — Transport Tycoon Deluxe reimplementation.
 - **[OpenLoco](https://github.com/OpenLoco/OpenLoco)** — Locomotion reimplementation.
@@ -496,6 +489,15 @@ These projects are especially useful for studying reverse engineering, compatibi
 - **[GemRB](https://github.com/gemrb/gemrb)** — Infinity Engine reimplementation.
 - **[reone](https://github.com/OldRepublicWizard/reone)** — Open-source engine capable of running Knights of the Old Republic games.
 - **[RVGL](https://gitlab.com/re-volt/rvgl)** — Re-Volt source port/rewrite.
+- **[R: Racing Evolution Recomp](https://github.com/PipeKnight/r-racing-evolution)** — Circuit racing with a wider camera. Requires your own PS2 disc image.
+- **[Sega Rally 2006 Recomp](https://github.com/PipeKnight/sega-rally-2006)** — Arcade rally racing with controller remapping. Requires your own PS2 disc image.
+- **[TOCA Race Driver 2 Recomp](https://github.com/PipeKnight/toca-race-driver-2)** — Touring car racing with analog trigger controls. Requires your own PS2 disc image.
+- **[TOCA Race Driver 3 Recomp](https://github.com/PipeKnight/toca-race-driver-3)** — Multi-discipline racing with wheel and pedal support. Requires your own PS2 disc image.
+- **[Tokyo Xtreme Racer 3 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-3)** — Highway racing with scripted battle and save tests. Requires your own PS2 disc image.
+- **[Tokyo Xtreme Racer Drift Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift)** — Mountain drift racing with analog trigger controls. Requires your own PS2 disc image.
+- **[Tokyo Xtreme Racer Drift 2 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2)** — Mountain racing with adjustable rendering resolution. Requires your own PS2 disc image.
+- **[Tokyo Xtreme Racer Zero Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-zero)** — Night highway racing with a low-spec display preset. Requires your own PS2 disc image.
+- **[WRC: Rally Evolved Recomp](https://github.com/PipeKnight/wrc-rally-evolved)** — Stage rally driving with wheel and pedal calibration. Requires your own PS2 disc image.
 - **[OpenTomb](https://github.com/opentomb/OpenTomb)** — Open-source Tomb Raider 1–5 engine remake.
 - **[OpenLiberty](https://github.com/FOSS-Supremacy/OpenLiberty)** — Open-source reimplementation of Grand Theft Auto III on the Godot Engine.
 - **[Descent 3](https://github.com/DescentDevelopers/Descent3)** — Classic six-degree-of-freedom shooter released open-source by the original developers.
