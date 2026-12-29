@@ -4,7 +4,7 @@
   "release_date": "2025-08-13",
   "counts": {
     "games": 275,
-    "reimplementations": 51,
+    "reimplementations": 60,
     "engines": 22,
     "tools": 15
   },
@@ -1573,6 +1573,11 @@
         "description": "X-COM engine recreation."
       },
       {
+        "name": "R: Racing Evolution Recomp",
+        "url": "https://github.com/PipeKnight/r-racing-evolution",
+        "description": "Circuit racing with a wider camera. Requires your own PS2 disc image."
+      },
+      {
         "name": "Raze",
         "url": "https://github.com/ZDoom/Raze",
         "description": "Modern Build-engine port."
@@ -1608,9 +1613,44 @@
         "description": "Portable runtime for many classic adventure games."
       },
       {
+        "name": "Sega Rally 2006 Recomp",
+        "url": "https://github.com/PipeKnight/sega-rally-2006",
+        "description": "Arcade rally racing with controller remapping. Requires your own PS2 disc image."
+      },
+      {
         "name": "Super Mario 64 decompilation",
         "url": "https://github.com/n64decomp/sm64",
         "description": "Complete decompilation/reconstruction project."
+      },
+      {
+        "name": "TOCA Race Driver 2 Recomp",
+        "url": "https://github.com/PipeKnight/toca-race-driver-2",
+        "description": "Touring car racing with analog trigger controls. Requires your own PS2 disc image."
+      },
+      {
+        "name": "TOCA Race Driver 3 Recomp",
+        "url": "https://github.com/PipeKnight/toca-race-driver-3",
+        "description": "Multi-discipline racing with wheel and pedal support. Requires your own PS2 disc image."
+      },
+      {
+        "name": "Tokyo Xtreme Racer 3 Recomp",
+        "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3",
+        "description": "Highway racing with scripted battle and save tests. Requires your own PS2 disc image."
+      },
+      {
+        "name": "Tokyo Xtreme Racer Drift 2 Recomp",
+        "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2",
+        "description": "Mountain racing with adjustable rendering resolution. Requires your own PS2 disc image."
+      },
+      {
+        "name": "Tokyo Xtreme Racer Drift Recomp",
+        "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-drift",
+        "description": "Mountain drift racing with analog trigger controls. Requires your own PS2 disc image."
+      },
+      {
+        "name": "Tokyo Xtreme Racer Zero Recomp",
+        "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-zero",
+        "description": "Night highway racing with a low-spec display preset. Requires your own PS2 disc image."
       },
       {
         "name": "UZDoom",
@@ -1626,6 +1666,11 @@
         "name": "Wargus",
         "url": "https://github.com/Wargus/wargus",
         "description": "Warcraft II mod built on Stratagus."
+      },
+      {
+        "name": "WRC: Rally Evolved Recomp",
+        "url": "https://github.com/PipeKnight/wrc-rally-evolved",
+        "description": "Stage rally driving with wheel and pedal calibration. Requires your own PS2 disc image."
       },
       {
         "name": "Yamagi Quake II",
