@@ -35,7 +35,7 @@ This repository is an **index, not a mirror**. The projects listed here remain t
 | Area | Approx. entries |
 | --- | ---: |
 | 🎮 Open-source games | 275 unique |
-| 🕹️ Classic reimplementations / source ports | 50 unique |
+| 🕹️ Classic reimplementations / source ports | 51 unique |
 | 🧩 Engines & frameworks | 22 unique |
 | 🛠️ Tools & libraries | 15 unique |
 | 📚 Learning resources | 10+ |
@@ -481,6 +481,7 @@ These projects are especially useful for studying reverse engineering, compatibi
 - **[Wargus](https://github.com/Wargus/wargus)** — Warcraft II mod built on Stratagus.
 - **[OpenFodder](https://github.com/OpenFodder/openfodder)** — Open-source port of Cannon Fodder; original game data remains separately licensed.
 - **[CorsixTH](https://github.com/CorsixTH/CorsixTH)** — Theme Hospital reimplementation.
+- **[DRIG](https://github.com/PipeKnight/drig-race-driver)** — Rust/Bevy engine reimplementation of Race Driver: GRID (2008) with playable races; requires the original PC game files.
 - **[OpenRCT2](https://github.com/OpenRCT2/OpenRCT2)** — RollerCoaster Tycoon 2 reimplementation.
 - **[OpenTTD](https://github.com/OpenTTD/OpenTTD)** — Transport Tycoon Deluxe reimplementation.
 - **[OpenLoco](https://github.com/OpenLoco/OpenLoco)** — Locomotion reimplementation.
