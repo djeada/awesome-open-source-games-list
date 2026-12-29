@@ -1484,7 +1484,7 @@
       },
       {
         "name": "Looking Glass",
-        "url": "https://github.com/skulitom/LookingGlass",
+        "url": "https://github.com/looking-glass-project/LookingGlass",
         "description": "Experimental Rust recreation of American McGee's Alice for Windows; requires compatible English 2011 game data."
       },
       {
