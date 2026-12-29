@@ -4,7 +4,7 @@
   "release_date": "2025-08-13",
   "counts": {
     "games": 275,
-    "reimplementations": 49,
+    "reimplementations": 51,
     "engines": 22,
     "tools": 15
   },
@@ -1438,6 +1438,11 @@
         "description": "Doom 64 reverse-engineering/source recreation project."
       },
       {
+        "name": "DRIG",
+        "url": "https://github.com/PipeKnight/drig-race-driver",
+        "description": "Rust/Bevy engine reimplementation of Race Driver: GRID (2008) with playable races; requires the original PC game files."
+      },
+      {
         "name": "DSDA-Doom",
         "url": "https://github.com/kraflab/dsda-doom",
         "description": "Doom source port focused on compatibility and demos."
@@ -1481,6 +1486,11 @@
         "name": "Julius",
         "url": "https://github.com/bvschaik/julius",
         "description": "Caesar III reimplementation."
+      },
+      {
+        "name": "Looking Glass",
+        "url": "https://github.com/looking-glass-project/LookingGlass",
+        "description": "Experimental Rust recreation of American McGee's Alice for Windows; requires compatible English 2011 game data."
       },
       {
         "name": "NBlood",
